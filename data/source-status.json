@@ -1,13 +1,6 @@
 {
-  "generated_at": "2026-11-29T18:07:36.563525Z",
+  "generated_at": "2026-11-30T00:38:34.538405Z",
   "sites": [
-    {
-      "site_id": "wallstreetcn",
-      "site_name": "华尔街见闻",
-      "ok": false,
-      "item_count": 0,
-      "error": "404 Client Error: Not Found for url: https://wallstreetcn.com/rss"
-    },
     {
       "site_id": "cs",
       "site_name": "中国证券报",
@@ -18,18 +11,6 @@
     {
       "site_id": "eastmoney",
       "site_name": "东方财富",
-      "ok": true,
-      "item_count": 0
-    },
-    {
-      "site_id": "cls",
-      "site_name": "财联社",
-      "ok": true,
-      "item_count": 0
-    },
-    {
-      "site_id": "36kr",
-      "site_name": "36氪",
       "ok": true,
       "item_count": 0
     },
@@ -46,6 +27,25 @@
       "ok": false,
       "item_count": 0,
       "error": "404 Client Error: Not Found for url: https://rss.sina.com.cn/news/fin_roll/01.xml"
+    },
+    {
+      "site_id": "36kr",
+      "site_name": "36氪",
+      "ok": true,
+      "item_count": 0
+    },
+    {
+      "site_id": "cls",
+      "site_name": "财联社",
+      "ok": true,
+      "item_count": 0
+    },
+    {
+      "site_id": "wallstreetcn",
+      "site_name": "华尔街见闻",
+      "ok": false,
+      "item_count": 0,
+      "error": "404 Client Error: Not Found for url: https://wallstreetcn.com/rss"
     },
     {
       "site_id": "tmtpost",
@@ -70,10 +70,10 @@
   ],
   "successful_sites": 4,
   "failed_sites": [
-    "wallstreetcn",
     "cs",
     "jiemian",
     "sina_finance",
+    "wallstreetcn",
     "huxiu",
     "stcn"
   ],
