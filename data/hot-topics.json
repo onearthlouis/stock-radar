@@ -1,15 +1,31 @@
 {
-  "generated_at": "2026-12-11T10:34:31.499965Z",
+  "generated_at": "2026-12-12T04:02:32.050244Z",
   "window_hours": 24,
-  "total_items_analyzed": 17,
+  "total_items_analyzed": 20,
   "hot_topics": [
     {
       "keyword": "机器人",
       "category": "板块",
       "count": 2,
       "sample_titles": [
-        "机器人赛道，突然挤满了大模型公司",
-        "科研实验室里的机器人学徒"
+        "具身机器人的人才战：大脑在升值，算法年薪高达300万元",
+        "赵长鹏资本版图大洗牌：机器人投资反超Web3，豪掷9亿美元投科技"
+      ]
+    },
+    {
+      "keyword": "量子",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场"
+      ]
+    },
+    {
+      "keyword": "IPO",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "OpenAI 计划于 2027 年初进行 IPO"
       ]
     }
   ]
