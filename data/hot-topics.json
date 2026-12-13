@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-12T20:00:05.241561Z",
+  "generated_at": "2026-12-13T08:29:13.018670Z",
   "window_hours": 24,
-  "total_items_analyzed": 18,
+  "total_items_analyzed": 19,
   "hot_topics": [
+    {
+      "keyword": "芯片",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "存算一体，全球芯片厂商的路线分野"
+      ]
+    },
     {
       "keyword": "机器人",
       "category": "板块",
-      "count": 3,
+      "count": 1,
       "sample_titles": [
-        "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
-        "中国人形机器人，会重演无人机的“大疆时刻”吗？",
-        "具身机器人的人才战：大脑在升值，算法年薪高达300万元"
+        "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑"
+      ]
+    },
+    {
+      "keyword": "医药",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "创新药加速进入临床与市场，医药企业如何把研发成果转化为长期价值？"
+      ]
+    },
+    {
+      "keyword": "汽车",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "岚图汽车换帅，卢放留下了怎样的家底？"
       ]
     },
     {
@@ -18,15 +40,23 @@
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场"
+        "AI没有攻破公钥密码，后量子迁移却提前了"
       ]
     },
     {
-      "keyword": "低空经济",
-      "category": "板块",
+      "keyword": "涨停",
+      "category": "市场",
       "count": 1,
       "sample_titles": [
-        "从资本造梦到泡沫退潮，低空经济开始重新算账"
+        "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察"
+      ]
+    },
+    {
+      "keyword": "跌停",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察"
       ]
     },
     {
@@ -34,7 +64,7 @@
       "category": "市场",
       "count": 1,
       "sample_titles": [
-        "OpenAI 计划于 2027 年初进行 IPO"
+        "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件"
       ]
     }
   ]
