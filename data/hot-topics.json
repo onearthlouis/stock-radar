@@ -1,6 +1,31 @@
 {
-  "generated_at": "2026-12-16T23:24:31.073184Z",
+  "generated_at": "2026-12-17T03:28:46.674812Z",
   "window_hours": 24,
-  "total_items_analyzed": 0,
-  "hot_topics": []
+  "total_items_analyzed": 18,
+  "hot_topics": [
+    {
+      "keyword": "汽车",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "谁在重新定义中国小车？"
+      ]
+    },
+    {
+      "keyword": "IPO",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "柳鑫股份将上会迎考：依赖沪电股份，IPO前夕亏损子公司被剥离报表"
+      ]
+    },
+    {
+      "keyword": "退市",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进"
+      ]
+    }
+  ]
 }
