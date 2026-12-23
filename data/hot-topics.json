@@ -1,22 +1,100 @@
 {
-  "generated_at": "2026-12-23T03:36:22.535886Z",
+  "generated_at": "2026-12-23T11:18:11.139152Z",
   "window_hours": 24,
-  "total_items_analyzed": 16,
+  "total_items_analyzed": 169,
   "hot_topics": [
     {
-      "keyword": "芯片",
+      "keyword": "半导体",
       "category": "板块",
-      "count": 1,
+      "count": 3,
       "sample_titles": [
-        "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万"
+        "中国半导体协会“不再抱有任何幻想”，形势究竟严峻到了什么程度？",
+        "别再抱幻想：美国新法案把半导体设备\"售后\"也写进了许可",
+        "中国半导体产业不再抱幻想：与其等黑夜过去，不如把灯火点亮"
       ]
     },
     {
-      "keyword": "储能",
+      "keyword": "新能源",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "国产车杀疯了，39个海外市场反超日系，新能源换道掀翻旧王",
+        "福建出台新能源集中报价新规！三条红线划定，跨集团、跨省一律不行"
+      ]
+    },
+    {
+      "keyword": "芯片",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "特朗普：已收到芯片管制法案，将谨慎审阅",
+        "331比0：美国芯片法案过关，请不要再抱有任何幻想"
+      ]
+    },
+    {
+      "keyword": "机器人",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "Figure 的400台机器人，正在验证具身智能的规模化学习",
+        "人类忙着“大睡”，机器人忙着上班"
+      ]
+    },
+    {
+      "keyword": "IPO",
+      "category": "市场",
+      "count": 2,
+      "sample_titles": [
+        "冰柜大战的“卖铲人”再闯IPO，给蒙牛、盒马、青岛啤酒等公司供应冰柜，年销60亿元",
+        "半年走完美股IPO，国产创新药NewCo刷新出海节奏"
+      ]
+    },
+    {
+      "keyword": "人工智能",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "时隔近9年，《电力法》迎来再修订！给储能“立户”，行业改按系统贡献分钱"
+        "硅谷六十年：迷幻药、灵媒与人工智能"
+      ]
+    },
+    {
+      "keyword": "医药",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "医保改革如何兼顾群众用药保障与医药创新？"
+      ]
+    },
+    {
+      "keyword": "消费",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "“梭哈”之后：AI消费硬件的魔幻一年"
+      ]
+    },
+    {
+      "keyword": "银行",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "2026年银行业罚没超20亿元，11家银行领“千万级”罚单，24人被终身禁业"
+      ]
+    },
+    {
+      "keyword": "汽车",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "智己汽车，困在上汽的技术理想里"
+      ]
+    },
+    {
+      "keyword": "量子",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想"
       ]
     }
   ]
