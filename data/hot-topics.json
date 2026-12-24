@@ -1,30 +1,82 @@
 {
-  "generated_at": "2026-12-23T23:25:22.483006Z",
+  "generated_at": "2026-12-24T03:37:34.138734Z",
   "window_hours": 24,
-  "total_items_analyzed": 27,
+  "total_items_analyzed": 77,
   "hot_topics": [
+    {
+      "keyword": "医疗",
+      "category": "板块",
+      "count": 3,
+      "sample_titles": [
+        "企业志 | 字节跳动：百亿投入下的AI医疗思考",
+        "企业志｜京东健康：卖药之外，AI医疗怎么赚钱？",
+        "从商汤到百川，都在喊医疗世界模型，离我们还有多远？"
+      ]
+    },
+    {
+      "keyword": "机器人",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "欧洲机器人，求助中国3D打印",
+        "融资金额成谜，这家机器人公司要证明波士顿动力是错的"
+      ]
+    },
+    {
+      "keyword": "消费",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "当消费者重新定义健康，健身行业如何变革？",
+        "高盛：明年消费电子还要涨价"
+      ]
+    },
     {
       "keyword": "新能源",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "福建出台新能源集中报价新规！三条红线划定，跨集团、跨省一律不行"
+        "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”"
       ]
     },
     {
-      "keyword": "医疗",
+      "keyword": "光伏",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "从商汤到百川，都在喊医疗世界模型，离我们还有多远？"
+        "中国光伏登顶这一年"
       ]
     },
     {
-      "keyword": "量子",
+      "keyword": "白酒",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "Anthropic又放大招：交出222份研究成果，证明了量子计算猜想"
+        "白酒调整进入尾声？三位基金经理展望2027年投资机会"
+      ]
+    },
+    {
+      "keyword": "新能源车",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "换电池4万、卖车8千，初代新能源车主迎来“斩杀线”"
+      ]
+    },
+    {
+      "keyword": "外资",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "逆势布局，三养投资10亿的海外首厂在嘉兴投产，外资方便面加快本地制造"
+      ]
+    },
+    {
+      "keyword": "退市",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "美邦服饰曝现金流危机：员工欠薪，股价已至退市边缘"
       ]
     }
   ]
