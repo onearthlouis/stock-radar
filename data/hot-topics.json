@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-26T02:33:00.855242Z",
+  "generated_at": "2026-12-26T09:37:48.084630Z",
   "window_hours": 24,
-  "total_items_analyzed": 39,
+  "total_items_analyzed": 89,
   "hot_topics": [
+    {
+      "keyword": "医疗",
+      "category": "板块",
+      "count": 3,
+      "sample_titles": [
+        "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融",
+        "暴露组学：个性化医疗离我们还有多远？",
+        "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”"
+      ]
+    },
+    {
+      "keyword": "消费",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "中国社会消费结构已经发生革命性的转变",
+        "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报"
+      ]
+    },
     {
       "keyword": "汽车",
       "category": "板块",
@@ -13,19 +32,59 @@
       ]
     },
     {
-      "keyword": "医疗",
+      "keyword": "芯片",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”"
+        "RISC-V的2026年，从电源芯片到数据中心"
       ]
     },
     {
-      "keyword": "消费",
+      "keyword": "光伏",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报"
+        "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？"
+      ]
+    },
+    {
+      "keyword": "储能",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？"
+      ]
+    },
+    {
+      "keyword": "金融",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "各掷6亿元互换控制权，蓝帆医疗将迎来新实控人王国梁，原实控人布局医疗产业金融"
+      ]
+    },
+    {
+      "keyword": "5G",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？"
+      ]
+    },
+    {
+      "keyword": "量子",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "旧时代密码告危，量子计算创业投资已经抢起来了"
+      ]
+    },
+    {
+      "keyword": "IPO",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "最火网红要IPO了"
       ]
     }
   ]
