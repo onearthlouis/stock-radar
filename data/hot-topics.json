@@ -1,30 +1,41 @@
 {
-  "generated_at": "2026-12-28T21:01:17.303037Z",
+  "generated_at": "2026-12-29T03:55:54.815240Z",
   "window_hours": 24,
-  "total_items_analyzed": 24,
+  "total_items_analyzed": 83,
   "hot_topics": [
     {
-      "keyword": "机器人",
+      "keyword": "芯片",
       "category": "板块",
       "count": 2,
       "sample_titles": [
-        "谁在卖造人形机器人的机器？",
-        "2026美国机器人交易复盘：资本热潮之下，谁能兑现估值？"
+        "开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办",
+        "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确"
       ]
     },
     {
-      "keyword": "券商",
+      "keyword": "消费",
       "category": "板块",
-      "count": 1,
+      "count": 2,
       "sample_titles": [
-        "中信证券、国泰海通、中金公司2026大对决：揭开券商一哥终极悬念"
+        "中国商业的深层变局：人们正在重新定义消费的价值",
+        "2026年，消费者的钱都花到哪里去了？"
+      ]
+    },
+    {
+      "keyword": "银行",
+      "category": "板块",
+      "count": 2,
+      "sample_titles": [
+        "全球银行业眼下头号任务：不惜代价防止AI网攻",
+        "银企直联风波：银行验签全部通过，钱为什么还是转走了？"
       ]
     },
     {
       "keyword": "汽车",
       "category": "板块",
-      "count": 1,
+      "count": 2,
       "sample_titles": [
+        "汽车代工，困在第一代",
         "汽车代工，困在第一代"
       ]
     },
@@ -33,7 +44,23 @@
       "category": "市场",
       "count": 1,
       "sample_titles": [
-        "扬州最大A股IPO来了"
+        "盘点丨2026年，谁的IPO梦碎了？"
+      ]
+    },
+    {
+      "keyword": "港股",
+      "category": "港股",
+      "count": 1,
+      "sample_titles": [
+        "开盘大涨100%，上海功率芯片公司港股敲钟，前中芯国际老兵创办"
+      ]
+    },
+    {
+      "keyword": "通胀",
+      "category": "宏观",
+      "count": 1,
+      "sample_titles": [
+        "温和通胀，天塌不下来"
       ]
     }
   ]
