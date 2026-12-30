@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T08:30:47.203528Z",
+  "generated_at": "2026-12-30T19:20:42.310940Z",
   "sites": [
     {
-      "site_id": "wallstreetcn",
-      "site_name": "华尔街见闻",
+      "site_id": "cs",
+      "site_name": "中国证券报",
       "ok": false,
       "item_count": 0,
-      "error": "404 Client Error: Not Found for url: https://wallstreetcn.com/rss"
+      "error": "404 Client Error: Not Found for url: https://www.cs.com.cn/rss/rss.xml"
     },
     {
       "site_id": "eastmoney",
@@ -15,11 +15,11 @@
       "item_count": 0
     },
     {
-      "site_id": "sina_finance",
-      "site_name": "新浪财经",
+      "site_id": "wallstreetcn",
+      "site_name": "华尔街见闻",
       "ok": false,
       "item_count": 0,
-      "error": "404 Client Error: Not Found for url: https://rss.sina.com.cn/news/fin_roll/01.xml"
+      "error": "404 Client Error: Not Found for url: https://wallstreetcn.com/rss"
     },
     {
       "site_id": "cls",
@@ -34,18 +34,11 @@
       "item_count": 0
     },
     {
-      "site_id": "jiemian",
-      "site_name": "界面新闻",
+      "site_id": "sina_finance",
+      "site_name": "新浪财经",
       "ok": false,
       "item_count": 0,
-      "error": "404 Client Error: Not Found for url: https://www.jiemian.com/rss/index.xml"
-    },
-    {
-      "site_id": "cs",
-      "site_name": "中国证券报",
-      "ok": false,
-      "item_count": 0,
-      "error": "404 Client Error: Not Found for url: https://www.cs.com.cn/rss/rss.xml"
+      "error": "404 Client Error: Not Found for url: https://rss.sina.com.cn/news/fin_roll/01.xml"
     },
     {
       "site_id": "stcn",
@@ -55,25 +48,32 @@
       "error": "404 Client Error: Not Found for url: https://www.stcn.com/rss/index.xml"
     },
     {
+      "site_id": "jiemian",
+      "site_name": "界面新闻",
+      "ok": false,
+      "item_count": 0,
+      "error": "404 Client Error: Not Found for url: https://www.jiemian.com/rss/index.xml"
+    },
+    {
       "site_id": "tmtpost",
       "site_name": "钛媒体",
       "ok": true,
-      "item_count": 18
+      "item_count": 17
     },
     {
       "site_id": "huxiu",
       "site_name": "虎嗅网",
       "ok": true,
-      "item_count": 132
+      "item_count": 6
     }
   ],
   "successful_sites": 5,
   "failed_sites": [
+    "cs",
     "wallstreetcn",
     "sina_finance",
-    "jiemian",
-    "cs",
-    "stcn"
+    "stcn",
+    "jiemian"
   ],
-  "fetched_raw_items": 150
+  "fetched_raw_items": 23
 }
