@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-30T22:42:51.497272Z",
+  "generated_at": "2026-12-31T03:31:44.085439Z",
   "window_hours": 24,
-  "total_items_analyzed": 24,
+  "total_items_analyzed": 74,
   "hot_topics": [
     {
-      "keyword": "IPO",
-      "category": "市场",
-      "count": 2,
+      "keyword": "半导体",
+      "category": "板块",
+      "count": 1,
       "sample_titles": [
-        "沃客非凡：九成收入来自印尼，巨额赎回负债高悬",
-        "知易生物：成立12年无产品商业化，累计烧钱超4亿元"
+        "2026年，半导体的钱流向了哪里？"
       ]
     },
     {
@@ -17,23 +16,47 @@
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "全球芯片设计企业TOP10 ，风起云涌"
+        "国产GPU的竞争，不再只是一颗芯片"
       ]
     },
     {
-      "keyword": "机器人",
+      "keyword": "人工智能",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？"
+        "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型"
       ]
     },
     {
-      "keyword": "消费",
+      "keyword": "储能",
       "category": "板块",
       "count": 1,
       "sample_titles": [
-        "单手零食崛起，消费动作正在改造货架"
+        "江变股份启动上市辅导：57年变压器厂把储能写进20亿元营收目标"
+      ]
+    },
+    {
+      "keyword": "银行",
+      "category": "板块",
+      "count": 1,
+      "sample_titles": [
+        "400 多笔划走 1800 多万元：银行校验全部通过，钱是怎么出去的？"
+      ]
+    },
+    {
+      "keyword": "增持",
+      "category": "市场",
+      "count": 1,
+      "sample_titles": [
+        "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型"
+      ]
+    },
+    {
+      "keyword": "美联储",
+      "category": "宏观",
+      "count": 1,
+      "sample_titles": [
+        "美联储几乎所有官员，都预计2027年将继续加息"
       ]
     }
   ]
